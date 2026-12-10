@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/id_copiar_texto" android:title="@string/copiar_texto" />
+    <item android:id="@+id/id_restaurar_texto" android:title="@string/restaurar_texto" />
+</menu>

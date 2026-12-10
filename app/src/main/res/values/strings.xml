@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">MiMenu</string>
+    <string name="vista_menu">Vista con Menu</string>
+    <string name="saludar">Saludar</string>
+    <string name="cambiar_texto">Cambiar texto</string>
+    <string name="saludo_menu">Hola desde el menú emergente</string>
+    <string name="texto_cambiado">Menú emergente activo</string>
+    <string name="menu_contextual">Texto seleccionado</string>
+    <string name="copiar_texto">Copiar texto</string>
+    <string name="restaurar_texto">Restaurar texto</string>
+    <string name="texto_copiado">Texto copiado</string>
+</resources>
